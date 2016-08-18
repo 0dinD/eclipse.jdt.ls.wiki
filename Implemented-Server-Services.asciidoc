@@ -64,9 +64,12 @@ Server implements the following services defined on LSP. And provides the extens
 .Extension to Language Server protocol
 [options="header" cols="2"]
 |=========================================================
-| Service | Notes
+| Method | Notes
 
-| language status notification
+| language/status
 | Sends a status to the client to be presented to users
+
+| java/ClassFileContents
+| Retrieve the contents of a .class file 
 
 |====
