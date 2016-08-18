@@ -1,3 +1,4 @@
+Server implements the following services defined on LSP. And provides the extensions indicated on Table 2
 
 .State of Language server protocol Server Capabilities
 [options="header" cols="3"]
