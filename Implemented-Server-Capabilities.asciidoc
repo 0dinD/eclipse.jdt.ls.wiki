@@ -1,1 +1,71 @@
-.
+
+.State of Language server protocol Server Capabilities
+[options="header" cols="3"]
+|=========================================================
+| Capability | State | Notes
+| hoverProvider
+| yes
+|
+
+| completionProvider
+| yes
+| No resolveProvider
+
+| signatureHelpProvider
+| no
+|
+
+| definitionProvider
+| yes
+|
+
+| referencesProvider
+| yes
+|
+
+| documentHighlightProvider
+| yes
+|
+
+| documentSymbolProvider
+| yes
+|
+
+| workspaceSymbolProvider
+| yes
+|
+
+| codeActionProvider
+| no
+|
+
+| codeLensProvider
+| yes
+| reference count
+
+| documentFormattingProvider
+| yes
+|
+
+| documentRangeFormattingProvider
+| yes
+|
+
+| documentOnTypeFormattingProvider
+| no
+|
+
+| renameProvider
+| no
+|
+|=========================================================
+
+.Extension to Language Server protocol
+[options="header" cols="2"]
+|=========================================================
+| Service | Notes
+
+| language status notification
+| Sends a status to the client to be presented to users
+
+|====
