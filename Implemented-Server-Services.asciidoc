@@ -10,7 +10,7 @@ Server implements the following services defined on LSP. And provides the extens
 
 | completionProvider
 | yes
-| No resolveProvider
+| 
 
 | signatureHelpProvider
 | no
