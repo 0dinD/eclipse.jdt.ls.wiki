@@ -1,4 +1,3 @@
-## Supported Language Server Protocol features
 The current implementation of JDT.LS supports most of [Language Server Protocol v3](https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md), as described below : 
 
 | Message| Supported |
