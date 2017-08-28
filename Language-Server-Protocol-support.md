@@ -20,7 +20,7 @@ The current implementation of JDT.LS supports most of [Language Server Protocol 
 | [↩️ textDocument/completion ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_completion) | &#10004; |
 | [↩️ completionItem/resolve ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#completionItem_resolve) | &#10004; |
 | [↩️ textDocument/hover ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_hover) | &#10004; |
-| [↩️ textDocument/signatureHelp ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_signatureHelp) | &#10008; |
+| [↩️ textDocument/signatureHelp ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_signatureHelp) | &#10004; |
 | [↩️ textDocument/references ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_references) | &#10004; |
 | [↩️ textDocument/documentHighlight ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_documentHighlight) | &#10004; |
 | [↩️ textDocument/documentSymbol ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_documentSymbol) | &#10004; |
@@ -33,7 +33,7 @@ The current implementation of JDT.LS supports most of [Language Server Protocol 
 | [↩️ codeLens/resolve ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#codeLens_resolve) | &#10004; |
 | [↩️ textDocument/documentLink ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_documentLink) | &#10004; |
 | [↩️ documentLink/resolve ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#documentLink_resolve) | &#10004; |
-| [↩️ textDocument/rename ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_rename) | &#10008; |
+| [↩️ textDocument/rename ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_rename) | &#10004; |
 
 
 But JDT.LS also enhances the default Language Server Protocol by [adding specific messages](JDT-LS-Extensions)
