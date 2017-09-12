@@ -1,4 +1,4 @@
-Server implements the following extensions that are not part of the LSP 
+The JDT Language Server implements the following extensions that are not part of the standard LSP 
 
 
 .Extension to Language Server protocol
