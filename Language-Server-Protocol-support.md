@@ -35,12 +35,4 @@ The current implementation of JDT.LS supports most of [Language Server Protocol 
 | [↩️ documentLink/resolve ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#documentLink_resolve) | &#10004; |
 | [↩️ textDocument/rename ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_rename) | &#10004; |
 
-
-The [initialize](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#initialize) request recognizes the following options ([initializationOptions](https://github.com/redhat-developer/vscode-java/blob/master/src/extension.ts#L54)):
-
-- bundles - a list of Java LS extensions
-- workspaceFolders - a list of workspace folders
-- settings - Java LS configuration settings - [Java LS configuration](https://github.com/redhat-developer/vscode-java/blob/master/package.json#L54)
-
-
 But JDT.LS also enhances the default Language Server Protocol by [adding specific messages](JDT-LS-Extensions)
