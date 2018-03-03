@@ -117,18 +117,6 @@ interface JavaConfiguration {
 ```
 
 ```typescript
-interface JdtLsOptions {
-        /**
-         * Specifies extra VM arguments used to launch the Java Language Server.
-         * Eg. use `-noverify -Xmx1G  -XX:+UseG1GC -XX:+UseStringDeduplication` to bypass class verification, 
-         * increase the heap size to 1GB and enable String deduplication with the G1 Garbage collector,
-         * default is "-noverify -Xmx1G -XX:+UseG1GC -XX:+UseStringDeduplication"
-         */
-        vmargs: string;
-}
-```
-
-```typescript
 interface EnabledOption {
         enabled: boolean;
 }
