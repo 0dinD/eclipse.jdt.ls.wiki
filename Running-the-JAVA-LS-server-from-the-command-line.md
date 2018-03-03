@@ -81,7 +81,6 @@ interface JavaConfiguration {
          * On Windows, backslashes must be escaped, i.e."java.home":"C:\\Program Files\\Java\\jdk1.8.0_161"
          */
         home?: string;
-        jdt?: JdtOptions;
         errors?: ErrorsOptions;
         configuration?: ConfigurationOptions;
         trace?: TraceOptions;
@@ -114,12 +113,6 @@ interface JavaConfiguration {
          */
         autobuild?: EnabledOption;
         completion: CompletionOptions;
-}
-```
-
-```typescript
-interface JdtOptions {
-        ls: JdtLsOptions;
 }
 ```
 
@@ -306,11 +299,6 @@ InitializeParams: {
         "settings": {
             "java": {
                 "home": "/usr/local/jdk-9.0.1",
-                "jdt": {
-                    "ls": {
-                        "vmargs": "-noverify -Xmx1G -XX:+UseG1GC -XX:+UseStringDeduplication"
-                    }
-                },
                 "errors": {
                     "incompleteClasspath": {
                         "severity": "warning"
