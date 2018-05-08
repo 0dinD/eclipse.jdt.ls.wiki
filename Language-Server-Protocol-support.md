@@ -35,4 +35,4 @@ The current implementation of JDT.LS supports most of [Language Server Protocol 
 | [↩️ documentLink/resolve ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#documentLink_resolve) | &#10004; |
 | [↩️ textDocument/rename ](https://github.com/Microsoft/language-server-protocol/blob/master/versions/protocol-2-x.md#textDocument_rename) | &#10004; |
 
-But JDT.LS also enhances the default Language Server Protocol by [adding specific messages](JDT-LS-Extensions)
+But JDT.LS also enhances the default Language Server Protocol by [adding specific messages](https://github.com/eclipse/eclipse.jdt.ls/wiki/Language-Server-Protocol-Extensions)
