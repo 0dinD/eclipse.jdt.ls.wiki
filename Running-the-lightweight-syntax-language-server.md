@@ -50,5 +50,6 @@ For socket, the client is expected to create the connections and wait for the se
 
 ## Make the syntax LS working with the standard LS
 
+The client is responsible for starting the server processes, managing the lifecycle of each server.
 - Start the syntax LS and standard LS in two separated JVMs. The syntax server will provide the syntax features before the importing job of the standard server is finished.
 - Shutdown the syntax server when the standard server is fully ready. This can be implemented through listening on the notification "ServiceReady" at the language client connected to the standard server.
