@@ -2,7 +2,7 @@
 
 ## Background
 
-When opening a Java folder, the standard language server first needs to parse the project files and download dependencies, then index the classes and build the workspace, finally provide the language features such as intellisense, refactoring and javadoc. Mostly, the import process probably takes several minutes to be ready, that will slow down the responsiveness of the language server. The goal of the lightweight syntax language server is to simplify the import process so that the server can quickly provide some basic features. The syntax server will mainly care about your source files and JDK libraries, providing outline, navigation between your sources and JDK, and javadoc.
+When opening a Java folder, the standard language server first needs to parse the project files and download dependencies, then index the classes and build the workspace, finally provide the language features such as IntelliSense, refactoring and javadoc. Mostly, the import process probably takes several minutes to be ready, that will slow down the responsiveness of the language server. The goal of the lightweight syntax language server is to simplify the import process so that the server can quickly provide some basic features. The syntax server will ignore third-party dependencies and disable the indexer and builder jobs to speed up the startup process. It will only add your sources and JDK to the classpath, providing outline, javadoc, and navigation between your sources and JDK.
 
 ## Starting the syntax language server
 
