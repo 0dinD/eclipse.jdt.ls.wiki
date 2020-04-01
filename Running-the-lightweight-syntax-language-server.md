@@ -1,4 +1,4 @@
-# Running the lightweight syntax language server
+Running the lightweight syntax language server
 
 ## Background
 
